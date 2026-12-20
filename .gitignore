@@ -1,0 +1,17 @@
+# secrets
+.env
+
+# raw data stays local (re-download with instructions in README)
+data/raw/
+
+# never commit resume or personal documents
+*.docx
+*.pdf
+
+# python / os
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.DS_Store

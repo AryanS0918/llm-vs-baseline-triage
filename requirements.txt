@@ -1,0 +1,5 @@
+# Pinned versions tested so far. Re-pin with `pip freeze` from your own venv
+# once the LLM SDK and Streamlit are added (Day 2-3).
+pandas==3.0.5
+scikit-learn==1.9.1
+tabulate==0.10.0
