@@ -3,6 +3,8 @@
 
 # raw data stays local (re-download with instructions in README)
 data/raw/
+# Keep the gold set's dataset labels local until hand-labelling is complete.
+data/splits/gold_dataset_labels.csv
 
 # never commit resume or personal documents
 *.docx

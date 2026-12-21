@@ -9,7 +9,15 @@ time saved, and failures.
 
 ## Data
 
-_TBD: dataset name, link, licence, download date, version._
+Customer support tickets by Tobi Bueck (Softoft), file
+`aa_dataset-tickets-multi-lang-5-2-50-version.csv` (file commit `255c10d`), from
+https://huggingface.co/datasets/Tobi-Bueck/customer-support-tickets, downloaded
+2026-12-20. Licence: CC BY-NC 4.0 (non-commercial use, attribution required).
+
+The tickets are synthetic (no real customers); names, phones and account numbers
+appear only as placeholder tags. English subset only: 16,338 tickets. The raw file
+is not committed; `data/splits/` holds the 1,000-ticket sample derived from it.
+Results on synthetic data may not carry over to real ticket streams.
 
 ## Results
 

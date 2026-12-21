@@ -11,8 +11,8 @@ Weak results get logged here too, not hidden.
 | Day 1 | 1.1 Repo setup (.gitignore, .env.example, structure) | Done |
 | Day 1 | 1.2 Dataset check: fields, licence, distributions, PII | Done |
 | Day 1 | 1.3 Decide labels + write `data/labels.md` | Done |
-| Day 1 | 1.4 Sample 1,000 EN tickets, dedupe, split 700/200/100 | Next |
-| Day 1 | 1.5 Hand-label 100 gold tickets (Aryan only, no model output) | |
+| Day 1 | 1.4 Sample 1,000 EN tickets, dedupe, split 700/200/100 | Done |
+| Day 1 | 1.5 Hand-label 100 gold tickets (Aryan only, no model output) | Next (Aryan) |
 | Day 1 | 1.6 Baseline: TF-IDF + LR, scored on 200 test set | |
 | Day 2 | 2.1 LLM script: JSON schema, retries, cost/latency log | |
 | Day 2 | 2.2 Prompt iteration on test set only | |
@@ -32,6 +32,8 @@ Weak results get logged here too, not hidden.
 | 2026-12-18 | Dataset: Tobi Bueck / Softoft customer support tickets | Only candidate with real urgency (priority) and team (queue) labels |
 | 2026-12-20 | Licence confirmed: CC BY-NC 4.0 (HF repo), non-commercial portfolio use OK, must credit | Source is the Hugging Face repo, not Kaggle |
 | 2026-12-20 | 8 intents from queue (Tech+IT merged; Customer Service+General Inquiry merged; HR kept separate); urgency = priority; team = fixed lookup from intent | Baseline must train on dataset labels; HR kept distinct at Aryan's call |
+| 2026-12-21 | Gold set fully random, not stratified | Matches real traffic; accepted that HR/Sales per-class results will be noisy |
+| 2026-12-21 | LLM: Anthropic Claude Haiku; hard spend cap $5 | Cheap, fast, official SDK |
 | 2026-12-20 | English rows only | Labelling and reply rating must be done by Aryan in a language he reads |
 | 2026-12-20 | Local Python is 3.10.12 (brief says 3.11) | Use 3.11 in a venv, or note 3.10 in README |
 
@@ -84,7 +86,28 @@ would hold only about 2. Decide sampling strategy in 1.4.
 > dataset's priority field, and a fixed intent-to-team lookup. Definitions were
 > written before any labelling (`data/labels.md`).
 
-### Next session (paused 2026-12-20)
-- Decide gold sampling: fully random vs floor of ~6 per intent (recommended).
-- Then 1.4: sampling script (dedupe incl. near-duplicates, 700/200/100 split).
-- Then 1.5: Aryan hand-labels gold_100.csv using data/labels.md, before any model output.
+### 2026-12-21 · 1.4 Splits
+Script: `src/make_splits.py` (seed 42) -> `data/splits/`, `data/gold_100_labelling.xlsx`,
+`results/split_report.md`. Tests: `tests/test_splits.py`, `tests/test_import_gold.py` (7 pass).
+
+- Cleaned `<br>` tags to newlines; text = subject + body.
+- 16,338 EN tickets -> 0 exact duplicates -> 16,096 after dropping tickets that share
+  their first 25 words -> shuffled, and kept only tickets with TF-IDF cosine < 0.9 to
+  every ticket already kept (2 skipped). Train / test / gold = 700 / 200 / 100.
+- Fully random, so rare intents are thin: hr_request has 7 train and 1 test ticket,
+  sales_inquiry 20 and 5. **Expect the baseline to do badly on these and per-class
+  numbers for them to be unreliable. Say so in the README.**
+- Gold dataset labels are in `data/splits/gold_dataset_labels.csv`. Do not open it
+  until hand-labelling is done.
+
+**README-ready (Method):**
+> Sampling: 1,000 English tickets drawn at random (seed 42) after removing exact
+> duplicates, tickets sharing their first 25 words, and any pair with TF-IDF cosine
+> similarity >= 0.9, so no near-duplicates cross splits. Split 700 train / 200 test /
+> 100 hand-labelled gold. The gold set is not stratified, so rare intents (HR, Sales)
+> have very few examples.
+
+### Next
+- 1.5 (Aryan): open `data/gold_100_labelling.xlsx`, label intent + urgency with the
+  dropdowns using `data/labels.md`, then run `python src/import_gold.py data/gold_100_labelling.xlsx`.
+- Meanwhile: 1.6 baseline on the test set, 2.1 LLM script.
