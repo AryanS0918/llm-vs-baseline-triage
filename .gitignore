@@ -17,3 +17,9 @@ __pycache__/
 venv/
 .pytest_cache/
 .DS_Store
+
+# dataset labels for the gold set: kept local (regenerate with src/make_splits.py)
+data/splits/gold_dataset_labels.csv
+
+# Gemini-converted copy of the gold sheet (AI-rewritten notes); the CSV is the source
+data/gold_100_labelled.xlsx

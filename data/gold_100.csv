@@ -1,0 +1,101 @@
+ticket_id,intent,urgency,notes
+row_23426,technical_issue,medium,"qb + pdffiller frozen, just 1 user"
+row_23146,product_question,low,"no subject, just asking for update/info so prod q"
+row_26672,product_question,low,
+row_14949,product_question,low,just asking how to optimize mysql
+row_17680,technical_issue,medium,"slow not down, med"
+row_14429,technical_issue,high,data breach -> auto high
+row_12517,technical_issue,medium,
+row_270,technical_issue,high,"printers/scanners disconnecting, blocking work"
+row_13384,technical_issue,medium,
+row_12117,technical_issue,medium,"no subj, delays not total block so med"
+row_12518,technical_issue,high,phishing breach
+row_17432,technical_issue,medium,
+row_11804,technical_issue,high,"says urgently requires assistance, algo glitch"
+row_20267,sales_inquiry,low,"could be prod q tbh, went w sales since sounds prospective"
+row_1382,product_question,low,"vague, sounds like feature/optimization ask"
+row_899,sales_inquiry,low,wants case studies + call -> sales
+row_10460,product_question,low,
+row_12305,technical_issue,medium,almost same as row_17432?
+row_8504,product_question,low,weirdly phrased (reads like a reply??) still prod q
+row_3608,technical_issue,high,unauth access hospital
+row_5839,technical_issue,high,breach / malware
+row_12765,technical_issue,high,
+row_17508,product_question,low,"hipaa/config q, nothing broken"
+row_8467,billing_payment,low,"borderline sales_inquiry, went billing cuz asks abt billing details & extra fees"
+row_14738,product_question,low,
+row_15952,product_question,low,
+row_2068,product_question,low,
+row_6013,billing_payment,medium,unexpected invoice charges
+row_23103,general_other,medium,"marketing engagement drop, not really a tech bug -> general_other"
+row_14257,technical_issue,high,short but breach = high
+row_5142,outage_report,low,"says already resolved?? still outage_report, put low since fixed"
+row_4200,technical_issue,high,unauth access
+row_18422,general_other,medium,"traffic drop, super vague - maybe tech issue if site broken? kept general_other"
+row_228,product_question,low,"config tweaks for outlook, nothing broken"
+row_10296,technical_issue,medium,
+row_2425,technical_issue,high,total malfunction -> high
+row_18517,general_other,medium,just marketing strategy stuff
+row_17745,technical_issue,medium,
+row_12986,technical_issue,high,crashing repeatedly
+row_18105,technical_issue,high,cant access medical data at all -> high
+row_11787,sales_inquiry,low,"borderline prod q, asking for case studies so sales"
+row_16405,general_other,low,already seeing some improvement so low
+row_22018,technical_issue,medium,tech vs outage? sounds like 1 team so tech_issue
+row_15724,outage_report,high,multiple users + server scaling lag -> outage
+row_17697,sales_inquiry,low,asking what services offered -> sales (borderline prod q)
+row_5950,billing_payment,high,"wrong invoice amounts after gateway update - billing vs tech, picked billing"
+row_16279,technical_issue,high,multiple users + urgent
+row_16894,outage_report,high,major outage blocking medical data
+row_16657,technical_issue,medium,mentions integration issues so tech not general
+row_21948,technical_issue,high,"major disruption, modem/net"
+row_2863,sales_inquiry,low,prospective? borderline prod q
+row_5221,technical_issue,medium,
+row_15306,technical_issue,high,2 intents (login + billing) -> fix login first so tech_issue
+row_27892,technical_issue,high,confirmed breach
+row_27134,technical_issue,medium,server overload during peak - maybe outage? kept tech_issue
+row_1408,technical_issue,high,possible data corruption -> def high
+row_5322,product_question,low,
+row_10062,technical_issue,high,breach + billing -> security first so tech_issue / high
+row_26370,technical_issue,high,"reads half like support reply lol, still unauth access"
+row_14286,technical_issue,medium,
+row_25855,product_question,low,
+row_6187,technical_issue,high,"systems down, could be outage_report, kept tech since says company's systems"
+row_1723,billing_payment,high,"basically dup of row_5950, same billing vs tech call"
+row_3625,technical_issue,high,
+row_828,technical_issue,high,truncated body? still clearly high impact workflow fail
+row_681,product_question,low,
+row_9865,sales_inquiry,low,"borderline prod q, wants case studies"
+row_10244,product_question,low,reads like sales copy at the end?? kept prod q
+row_12390,technical_issue,high,
+row_10759,technical_issue,high,
+row_676,technical_issue,high,blocking workflow after upgrade
+row_26585,technical_issue,high,"super short, medical security concern -> tech high to be safe"
+row_20606,technical_issue,medium,suspects tech issue/algo so went tech_issue (borderline general)
+row_12457,billing_payment,medium,
+row_5223,outage_report,high,org-wide across macOS/VPN/SAP -> outage_report (could be tech)
+row_25361,technical_issue,medium,
+row_23340,sales_inquiry,low,evaluating if service fits -> sales_inquiry
+row_15732,technical_issue,medium,
+row_15311,product_question,low,
+row_5601,technical_issue,high,literally says high-priority
+row_8075,product_question,low,
+row_24880,product_question,low,
+row_15494,general_other,medium,same marketing engagement stuff -> general_other
+row_5210,technical_issue,high,"data sync failing, urgent"
+row_12705,technical_issue,high,
+row_26337,sales_inquiry,low,asking what services you offer -> sales
+row_26084,product_question,low,
+row_14022,technical_issue,high,unauth access
+row_23960,product_question,low,"proactive security advice, nothing broken"
+row_5540,outage_report,high,"outage, still resolving"
+row_17605,technical_issue,high,"crash during peak hrs, borderline outage"
+row_15707,general_other,low,weird promo/SEO question -> general_other (maybe sales?)
+row_25330,technical_issue,high,potential breach w patient info
+row_6254,technical_issue,high,"failed updates causing interruptions, borderline outage"
+row_9310,technical_issue,medium,"capacity request for slowness, med"
+row_13083,technical_issue,high,
+row_25424,product_question,low,borderline general_other
+row_28367,technical_issue,high,
+row_1828,outage_report,high,intermittent peak outages
+row_3957,product_question,low,
